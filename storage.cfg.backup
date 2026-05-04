@@ -1,0 +1,11 @@
+dir: local
+	path /var/lib/vz
+	content import,iso,images,rootdir,backup,vztmpl
+	shared 0
+
+dir: demn
+	path /home/sedboi/demn/proxmox
+	content images,iso,backup,vztmpl,rootdir
+	prune-backups keep-all=1
+	shared 0
+

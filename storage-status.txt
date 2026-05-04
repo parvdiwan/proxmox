@@ -1,0 +1,3 @@
+Name         Type     Status     Total (KiB)      Used (KiB) Available (KiB)        %
+demn          dir     active       960303848       706299232       205150104   73.55%
+local         dir     active       230487464        94104216       126268912   40.83%

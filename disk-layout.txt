@@ -1,0 +1,13 @@
+NAME           SIZE FSTYPE      MOUNTPOINT         UUID
+loop0            2G ext4                           c0036f9e-9235-489f-88c9-7477d93c90db
+loop1            2G ext4                           8b3e59c6-0720-4662-a54a-158a801e4dc2
+loop2            2G ext4                           a825dc33-c4d4-4275-885d-6d4136a75e4c
+loop3            1G ext4                           6b118392-b20e-45f9-8ca8-bd1380ff459c
+sda          931.5G ext4        /home/sedboi/media 84ebc9ac-869e-4e95-8f98-7397090d805a
+sdb          931.5G ext4        /home/sedboi/demn  29be196f-b19e-4685-af17-d7bd18e26586
+nvme0n1      232.9G                                
+├─nvme0n1p1   1007K                                
+├─nvme0n1p2      1G vfat        /boot/efi          769A-CA68
+└─nvme0n1p3  231.9G LVM2_member                    ATTeM1-uvkp-wcqm-MdwV-HSbB-3NNR-UrKfVE
+  ├─pve-root 223.9G ext4        /                  579eb831-2d63-4e85-97c3-a41c7ebca5ab
+  └─pve-swap     8G swap        [SWAP]             34639a47-109f-4b34-a614-0c5b94118924
